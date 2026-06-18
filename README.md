@@ -1,0 +1,1 @@
+# Minecraft_Resourcepack_Template
