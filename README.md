@@ -1,3 +1,5 @@
+<img width="192" height="49" alt="image" src="https://github.com/user-attachments/assets/155ee2f7-c7a6-4c25-a74d-b40ea0f80928" />
+
 # dinonuggie´s Minecraft Resourcepack Template
 Template for your own Minecraft Resourcepack
 
@@ -19,7 +21,7 @@ If your done, export it as a png file (totem_of_undying.png),
 and rename it exactly to your chosen item. (totem_of_undying)
 If your done renaming it, put it in the assets\minecraft\textures\item folder.
 Highlight everything and make a zip folder. Rename the zip file to your Pack´s Name, for Example: "Template Pack"
-Now youre done! Start minecraft, go to the Settings, go on resource packs, go on open dictory,
+Now youre done! Start minecraft, go to the Settings, go on resource packs, go on open dictory/pack folder,
 and put your ZIP file in there! Just choose it as "in use" pack.
 
 # Licence
